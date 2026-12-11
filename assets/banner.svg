@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Matheus — Software Developer &amp; SaaS Builder">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b0d12"/>
+      <stop offset="1" stop-color="#141824"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.85" cy="0.2" r="0.6">
+      <stop offset="0" stop-color="#3b82f6" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#3b82f6" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="300" rx="16" fill="url(#bg)"/>
+  <rect width="1200" height="300" rx="16" fill="url(#grid)"/>
+  <rect width="1200" height="300" rx="16" fill="url(#glow)"/>
+  <rect x="72" y="88" width="4" height="124" rx="2" fill="#3b82f6"/>
+  <text x="100" y="140" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="56" font-weight="700" fill="#f5f7fa" letter-spacing="-1">Matheus</text>
+  <text x="100" y="182" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="24" font-weight="500" fill="#9aa4b2">Software Developer &amp; SaaS Builder</text>
+  <text x="100" y="212" font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="15" fill="#5b6575">SaaS · automação · IA aplicada · WhatsApp · vídeo</text>
+  <g font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="14" fill="#7c8696">
+    <text x="820" y="118">$ stack --principal</text>
+    <text x="820" y="146" fill="#c9d1d9">Python · TypeScript</text>
+    <text x="820" y="170" fill="#c9d1d9">FastAPI · NestJS · Next.js</text>
+    <text x="820" y="194" fill="#c9d1d9">PostgreSQL · Redis · Docker</text>
+  </g>
+</svg>

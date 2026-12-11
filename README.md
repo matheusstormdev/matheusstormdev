@@ -36,10 +36,3 @@ Somente o que aparece nos projetos acima.
 **Infra:** Docker · RunPod Serverless (CUDA) · Caddy · Cloudflare Tunnel · VPS Windows Server
 
 **Testes:** pytest · Vitest · Jest · Playwright
-
-## Atividade
-
-<img src="https://github-readme-stats.vercel.app/api?username=matheusstormdev&show_icons=true&count_private=true&hide_border=true&theme=transparent&title_color=3b82f6&icon_color=3b82f6&text_color=9aa4b2" alt="Estatísticas do GitHub" height="165">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=matheusstormdev&layout=compact&hide_border=true&theme=transparent&title_color=3b82f6&text_color=9aa4b2" alt="Linguagens mais usadas" height="165">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=matheusstormdev&hide_border=true&bg_color=00000000&color=9aa4b2&line=3b82f6&point=f5f7fa&area=true&area_color=3b82f6" alt="Gráfico de contribuições" width="100%">
